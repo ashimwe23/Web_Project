@@ -3,7 +3,7 @@
  color: black;
  font-size: 16px;
  vertical-align: inherit;
-
+ padding:2px 0px ;
 }
 .menu{
   text-align: center;
@@ -16,4 +16,18 @@
 }
 font{
     padding-left: 1cm;
+
+}
+.form{
+    padding-left: 15cm;
+    padding: auto;
+    padding-bottom: 0cm;
+    padding-top: 0cm;
+}
+.text{
+    background-color: blue;
+    color: white; 
+    font-size: 13px;
+    padding-left: 23cm;
+    border-radius: 10px;
 }
