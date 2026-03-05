@@ -1,0 +1,19 @@
+.button{
+ text-align: center;
+ color: black;
+ font-size: 16px;
+ vertical-align: inherit;
+
+}
+.menu{
+  text-align: center;
+  font-size: 16px;  
+  vertical-align: inherit;
+  justify-content:space-between;
+  padding:2px 0px;
+  background:white;
+  gap:30px;
+}
+font{
+    padding-left: 1cm;
+}
